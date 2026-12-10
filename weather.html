@@ -3,27 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Weather-app</title>
+    <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7NzrSfLztYfmVHUEioeF27DJwP5Q2Ywa2FAkgHfm2ig&s=10" >
+    <link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
-    <div class="container">
-        <div class="sidebar">
+    <div class="weather-app">
+        <div class="weather-sidebar">
             <div>
                 <img width="20px" src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="">
                 <p>Weather </p>
             </div>
             <div>
-               <button class="Sbtn">Current</button>
-               <button class="Sbtn">ForeCast</button>
-               <button class="Sbtn">About</button>
+               <button class="side-btn">Current</button>
+               <button class="side-btn">ForeCast</button>
+               <button class="side-btn">About</button>
             </div>
             <p>
                 Check the weather plan your day!
             </p>
         </div>
-        <div class="content">
-                <div class="uperpart">
-                    <div class="searchBox">
+        <div class="weather-main">
+                <div class="weather-header">
+                    <div class="search-city">
                         <input type="search" name="" id="" placeholder="Search for a city">
                         <button type="button">&#128269;</button>
 
@@ -33,8 +35,8 @@
                         <p>Dec 9,2026- 9:22 PM</p>
                     </div>
                 </div>
-                <div class="lowerPart">
-                       <div class="InTemperature" >
+                <div class="weather-dashboard">
+                       <div class="current-weather" >
                          <h2>New Delhi</h2>
                         <p>Delhi, India</p>
                         <img src="" alt="">
@@ -44,39 +46,39 @@
                         </p>
                         <p>Feeels like 16.6 C</p>
                        </div>
-                       <div class="TemDetails">
-                            <div>
+                       <div class="weather-details">
+                            <div class="details-item">
                                 &#x1F4A7;
                                 <p>Humidity</p>
                                 <h4>54%</h4>
                             </div>
-                            <div>
+                            <div class="details-item">
                                 &#8779;
                                 <p>Wind Speed</p>
                                 <h4>6.1 km/h</h4>
                             </div>
-                            <div>
+                            <div class="details-item">
                                 &#127777;
                                 <p>Pressure</p>
                                 <h4>1015 mb</h4>
                             </div>
-                            <div>
+                            <div class="details-item">
                                 &#128065;
                                 <p>Visibility</p>
                                 <h4>7.6 km</h4>
                             </div>
-                            <div>
+                            <div class="details-item">
                                 &#x2601;
                                 <p>Cloud Cover</p>
                                 <h4>5%</h4>
                             </div>
-                            <div>
+                            <div class="details-item">
                                 &#x2600;
                                 <p>UV Index</p>
                                 <h4>0</h4>
                             </div>
                        </div>
-                       <div class="updateTime" >
+                       <div class="wsun-info" >
                             <p>Last Updated 9:15 Pm</p>
                             <span>
                                 <img width="10px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbumPmfoNGJp9sZCSar5I6YCQW7f-N_AGm_0E7_Kmr9g&s=10" alt="">
