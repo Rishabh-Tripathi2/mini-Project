@@ -11,15 +11,16 @@
     <div class="weather-app">
         <div class="weather-sidebar">
             <div>
-                <img width="20px" src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="">
-                <p>Weather </p>
+                <img  src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="">
+                <p class="weather-sidebar-headp" >Weather </p>
+                <p>Live better</p>
             </div>
-            <div>
+            <div class="weather-sidebar-btns">
                <button class="side-btn">Current</button>
                <button class="side-btn">ForeCast</button>
                <button class="side-btn">About</button>
             </div>
-            <p>
+            <p class="weather-sidebar-p">
                 Check the weather plan your day!
             </p>
         </div>
@@ -30,64 +31,74 @@
                         <button type="button">&#128269;</button>
 
                     </div>
-                    <div>
-                        <img width="10px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRKKblgT2-8rhXCKMXuWx5ltsDXNXQBcZEHD63Ijx8Nw&s=10" alt="">
+                    <div class="weather-header-date">
+                        <img  src="./live.png" alt="">
                         <p>Dec 9,2026- 9:22 PM</p>
                     </div>
                 </div>
                 <div class="weather-dashboard">
                        <div class="current-weather" >
-                         <h2>New Delhi</h2>
-                        <p>Delhi, India</p>
-                        <img src="" alt="">
-                        <h1>18.1C</h1>
-                        <p>
-                            Smoky haze
-                        </p>
-                        <p>Feeels like 16.6 C</p>
+                        <div class="current-location">
+                            <span style="color: blue; font-size: 30px;"> &#128205; </span>
+                            <div>
+                                <h2>New Delhi</h2>
+                                <p>Delhi, India</p>
+                            </div>
+                        </div>
+                        <h1>18.1  &#8451;</h1>
+                        <div class="current-temperature">
+                            <span style="color: white; font-size: 30px;">🌫️</span>
+                            <p> Smoky haze </p>
+                        </div>
+                        <div class="current-w">
+                           <span style="color: white; font-size: 30px;">🌡️</span>
+                            <p>  Feeels like 16.6  &#8451;</p>
+                        </div>
                        </div>
                        <div class="weather-details">
                             <div class="details-item">
-                                &#x1F4A7;
+                                <span style=" font-size: 30px;">&#x1F4A7;</span>
                                 <p>Humidity</p>
                                 <h4>54%</h4>
                             </div>
                             <div class="details-item">
-                                &#8779;
+                                 <span style="font-size: 30px;" class="weather-icon">🌬️</span>
                                 <p>Wind Speed</p>
                                 <h4>6.1 km/h</h4>
                             </div>
                             <div class="details-item">
-                                &#127777;
+                                <span style=" font-size: 30px;">🧭</span>
                                 <p>Pressure</p>
                                 <h4>1015 mb</h4>
                             </div>
                             <div class="details-item">
-                                &#128065;
+                                <span style=" font-size: 30px;">👁️</span>
                                 <p>Visibility</p>
                                 <h4>7.6 km</h4>
                             </div>
                             <div class="details-item">
-                                &#x2601;
+                                <span style=" font-size: 30px;">☁️</span>
                                 <p>Cloud Cover</p>
                                 <h4>5%</h4>
                             </div>
                             <div class="details-item">
-                                &#x2600;
+                                <span style="color: yellow; font-size: 30px;">☀️</span>
                                 <p>UV Index</p>
                                 <h4>0</h4>
                             </div>
                        </div>
                        <div class="wsun-info" >
                             <p>Last Updated 9:15 Pm</p>
-                            <span>
-                                <img width="10px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbumPmfoNGJp9sZCSar5I6YCQW7f-N_AGm_0E7_Kmr9g&s=10" alt="">
-                                <p>Sunrise 6:52AM</p>
-                            </span>
-                            <span>
-                                <img width="10px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwg0huJ8HmPx0XEz7RC9D2uW-H5N0kw-Ey5kOArmQb0g&s=10" alt="">
-                                <p>Sunset 5:29PM</p>
-                            </span>
+                            <div>
+                                <span class="wsun-info-x">
+                                    <span style=" font-size: 30px;">🌅</span>
+                                    <p>Sunrise 6:52AM</p>
+                                </span>
+                                <span class="wsun-info-x">
+                                    <span style=" font-size: 30px;">🌇</span>
+                                    <p>Sunset 5:29PM</p>
+                                </span>
+                            </div>
                        </div>
                 </div>
         </div>
